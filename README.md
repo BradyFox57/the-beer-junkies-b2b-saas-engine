@@ -11,7 +11,7 @@ then answers the question that matters on brew day: *can we brew this, and if no
 
 ## What's built so far
 
-| | |
+| Feature | What it does |
 |---|---|
 | **Read an invoice or recipe** (in testing) | AI reads the photo or file. A person confirms anything missing or uncertain before stock changes |
 | **Keep stock honest** | Receipts, usage, waste, counts and corrections, each with who, when and why |
@@ -44,10 +44,11 @@ About 1,050 automated tests run without a network connection. For recent feature
 
 ## Try the sample
 
-[`sample/`](sample) is a simplified example, written for this page, of the "unknown is never zero" rule. It needs only Python 3.11 or later.
+[`brew_check.py`](brew_check.py) is a simplified example, written for this page, of the "unknown is never zero" rule. It needs only Python 3.11 or later.
+
+Its tests are in [`test_brew_check.py`](test_brew_check.py). Download both files, then run:
 
 ```bash
-cd sample
 python -m unittest -v
 ```
 
